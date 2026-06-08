@@ -1,0 +1,6 @@
+{
+  "name": "IoT Pump Status",
+  "description": "IoT pump status monitoring server and mobile telemetry dashboard for ESP32 and SIM800L.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
